@@ -16,7 +16,7 @@ This is where all the documentation for using and collaborating to the SuperSimp
 ## game master's tools, tips and tricks
 * game master hand book
 
-# collaboration
+# collaboration and contribution
 ## rule sets
 ### character sheets
 ### classes
